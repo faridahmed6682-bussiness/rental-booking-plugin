@@ -1,0 +1,590 @@
+# Copyright (C) 2026 Rental Booking Team
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Rental Booking for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://example.com/\n"
+"POT-Creation-Date: 2026-12-07 02:30+06:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: manual\n"
+"X-Domain: rental-booking-for-woocommerce\n"
+
+#: rental-booking-for-woocommerce.php
+msgid "%s requires WooCommerce to be installed and active. Please install and activate WooCommerce."
+msgstr ""
+
+#: rental-booking-for-woocommerce.php
+msgid "Rental Booking for WooCommerce"
+msgstr ""
+
+#: includes/class-wc-product-rental-booking.php
+#: includes/rbfw-frontend.php
+msgid "Please choose a valid start and end date."
+msgstr ""
+
+#: includes/class-wc-product-rental-booking.php
+#: includes/rbfw-frontend.php
+msgid "The end date must be after the start date."
+msgstr ""
+
+#: includes/class-wc-product-rental-booking.php
+msgid "The minimum rental period is %d day(s)."
+msgstr ""
+
+#: includes/class-wc-product-rental-booking.php
+msgid "The maximum rental period is %d day(s)."
+msgstr ""
+
+#: includes/class-wc-product-rental-booking.php
+msgid "Start date"
+msgstr ""
+
+#: includes/class-wc-product-rental-booking.php
+msgid "End date"
+msgstr ""
+
+#: includes/class-wc-product-rental-booking.php
+msgid "/ day"
+msgstr ""
+
+#: includes/class-wc-product-rental-booking.php
+#: includes/rbfw-settings.php
+msgid "Rental Booking"
+msgstr ""
+
+#: includes/rbfw-admin-bookings.php
+msgid "Pending"
+msgstr ""
+
+#: includes/rbfw-admin-bookings.php
+msgid "Confirmed"
+msgstr ""
+
+#: includes/rbfw-admin-bookings.php
+msgid "Paid"
+msgstr ""
+
+#: includes/rbfw-admin-bookings.php
+msgid "Cancelled"
+msgstr ""
+
+#: includes/rbfw-admin-bookings.php
+msgid "Refunded"
+msgstr ""
+
+#: includes/rbfw-admin-bookings.php
+msgid "Completed"
+msgstr ""
+
+#: includes/rbfw-admin-bookings.php
+msgid "Rental booking #%d was cancelled from WooCommerce > Rental Bookings. The order status and any payment were not changed automatically."
+msgstr ""
+
+#: includes/rbfw-admin-bookings.php
+#: includes/rbfw-emails.php
+msgid "Booking ID"
+msgstr ""
+
+#: includes/rbfw-admin-bookings.php
+#: includes/rbfw-emails.php
+msgid "Product"
+msgstr ""
+
+#: includes/rbfw-admin-bookings.php
+#: includes/rbfw-emails.php
+msgid "Customer"
+msgstr ""
+
+#: includes/rbfw-admin-bookings.php
+#: includes/rbfw-emails.php
+msgid "Rental dates"
+msgstr ""
+
+#: includes/rbfw-admin-bookings.php
+#: includes/rbfw-cart-checkout.php
+#: includes/rbfw-emails.php
+#: includes/rbfw-frontend.php
+msgid "Days"
+msgstr ""
+
+#: includes/rbfw-admin-bookings.php
+#: includes/rbfw-emails.php
+msgid "Total"
+msgstr ""
+
+#: includes/rbfw-admin-bookings.php
+#: includes/rbfw-cart-checkout.php
+#: includes/rbfw-emails.php
+msgid "Deposit"
+msgstr ""
+
+#: includes/rbfw-admin-bookings.php
+msgid "Status"
+msgstr ""
+
+#: includes/rbfw-admin-bookings.php
+msgid "Created"
+msgstr ""
+
+#: includes/rbfw-admin-bookings.php
+msgid "Approve"
+msgstr ""
+
+#: includes/rbfw-admin-bookings.php
+msgid "Cancel"
+msgstr ""
+
+#: includes/rbfw-admin-bookings.php
+msgid "View"
+msgstr ""
+
+#: includes/rbfw-admin-bookings.php
+#: includes/rbfw-emails.php
+msgid "Product #%d"
+msgstr ""
+
+#: includes/rbfw-admin-bookings.php
+msgid "Customer #%d"
+msgstr ""
+
+#: includes/rbfw-admin-bookings.php
+msgid "Guest"
+msgstr ""
+
+#: includes/rbfw-admin-bookings.php
+msgid "The bookings data layer is not loaded yet. Please make sure the plugin files are complete."
+msgstr ""
+
+#: includes/rbfw-admin-bookings.php
+msgid "No bookings found."
+msgstr ""
+
+#: includes/rbfw-admin-bookings.php
+msgid "Rental Bookings"
+msgstr ""
+
+#: includes/rbfw-admin-bookings.php
+#: includes/rbfw-settings.php
+msgid "You do not have sufficient permissions to access this page."
+msgstr ""
+
+#: includes/rbfw-admin-bookings.php
+msgid "Booking approved."
+msgstr ""
+
+#: includes/rbfw-admin-bookings.php
+msgid "Booking cancelled."
+msgstr ""
+
+#: includes/rbfw-admin-bookings.php
+msgid "Could not change the booking status."
+msgstr ""
+
+#: includes/rbfw-admin-bookings.php
+msgid "Those dates are no longer available, so the booking was not approved."
+msgstr ""
+
+#: includes/rbfw-admin-bookings.php
+msgid "%d booking(s) approved."
+msgstr ""
+
+#: includes/rbfw-admin-bookings.php
+msgid "%d booking(s) cancelled."
+msgstr ""
+
+#: includes/rbfw-admin-bookings.php
+msgid "%1$d booking(s) approved; %2$d could not be approved because the dates are no longer available."
+msgstr ""
+
+#: includes/rbfw-admin-bookings.php
+msgid "Filter by status"
+msgstr ""
+
+#: includes/rbfw-admin-bookings.php
+msgid "All statuses"
+msgstr ""
+
+#: includes/rbfw-admin-bookings.php
+msgid "Filter by product"
+msgstr ""
+
+#: includes/rbfw-admin-bookings.php
+msgid "All products"
+msgstr ""
+
+#: includes/rbfw-admin-bookings.php
+msgid "From"
+msgstr ""
+
+#: includes/rbfw-admin-bookings.php
+msgid "To"
+msgstr ""
+
+#: includes/rbfw-admin-bookings.php
+msgid "Filter"
+msgstr ""
+
+#: includes/rbfw-admin-bookings.php
+msgid "Clear filters"
+msgstr ""
+
+#: includes/rbfw-admin-bookings.php
+msgid "Booking not found."
+msgstr ""
+
+#: includes/rbfw-admin-bookings.php
+msgid "Back to bookings"
+msgstr ""
+
+#: includes/rbfw-admin-bookings.php
+msgid "Booking #%d"
+msgstr ""
+
+#: includes/rbfw-admin-bookings.php
+msgid "Order"
+msgstr ""
+
+#: includes/rbfw-admin-bookings.php
+msgid "Order #%d"
+msgstr ""
+
+#: includes/rbfw-admin-bookings.php
+msgid "Approve booking"
+msgstr ""
+
+#: includes/rbfw-admin-bookings.php
+msgid "Cancel booking"
+msgstr ""
+
+#: includes/rbfw-cart-checkout.php
+msgid "Security check failed. Please try again."
+msgstr ""
+
+#: includes/rbfw-cart-checkout.php
+msgid "Please choose a start and end date for your rental."
+msgstr ""
+
+#: includes/rbfw-cart-checkout.php
+msgid "Those dates are not available. Please choose different dates."
+msgstr ""
+
+#: includes/rbfw-cart-checkout.php
+msgid "Rental start"
+msgstr ""
+
+#: includes/rbfw-cart-checkout.php
+msgid "Rental end"
+msgstr ""
+
+#: includes/rbfw-cart-checkout.php
+msgid "Rental deposit (refundable)"
+msgstr ""
+
+#: includes/rbfw-cart-checkout.php
+msgid "Rental deposit (refundable) — %s"
+msgstr ""
+
+#: includes/rbfw-cart-checkout.php
+msgid "\"%s\" is no longer available for the selected dates. Please choose different dates."
+msgstr ""
+
+#: includes/rbfw-cart-checkout.php
+msgid "Select dates"
+msgstr ""
+
+#: includes/rbfw-emails.php
+msgid "Unknown product"
+msgstr ""
+
+#: includes/rbfw-emails.php
+msgid "Booking ID: #%d"
+msgstr ""
+
+#: includes/rbfw-emails.php
+msgid "Product: %s"
+msgstr ""
+
+#: includes/rbfw-emails.php
+msgid "Rental dates: %1$s to %2$s"
+msgstr ""
+
+#: includes/rbfw-emails.php
+msgid "Days: %d"
+msgstr ""
+
+#: includes/rbfw-emails.php
+msgid "Total: %s"
+msgstr ""
+
+#: includes/rbfw-emails.php
+msgid "Deposit: %s"
+msgstr ""
+
+#: includes/rbfw-emails.php
+msgid "[%1$s] New rental booking #%2$d"
+msgstr ""
+
+#: includes/rbfw-emails.php
+msgid "A new rental booking (#%d) was received."
+msgstr ""
+
+#: includes/rbfw-emails.php
+msgid "Customer: %1$s (%2$s)"
+msgstr ""
+
+#: includes/rbfw-emails.php
+msgid "no email on file"
+msgstr ""
+
+#: includes/rbfw-emails.php
+msgid "Review the booking: %s"
+msgstr ""
+
+#: includes/rbfw-emails.php
+msgid "Review the booking"
+msgstr ""
+
+#: includes/rbfw-emails.php
+msgid "[%1$s] Your rental booking #%2$d was received"
+msgstr ""
+
+#: includes/rbfw-emails.php
+msgid "Thank you — we received your rental booking. We will review it and confirm it shortly."
+msgstr ""
+
+#: includes/rbfw-emails.php
+msgid "What happens next: the shop will confirm your booking, and we will email you again once it is approved."
+msgstr ""
+
+#: includes/rbfw-emails.php
+msgid "[%1$s] Your rental booking #%2$d is confirmed"
+msgstr ""
+
+#: includes/rbfw-emails.php
+msgid "Good news — your rental booking is confirmed. We look forward to seeing you."
+msgstr ""
+
+#: includes/rbfw-emails.php
+msgid "Please keep this email for your records and bring it with you when you collect the rental."
+msgstr ""
+
+#: includes/rbfw-emails.php
+msgid "[%1$s] Your rental booking #%2$d was cancelled"
+msgstr ""
+
+#: includes/rbfw-emails.php
+msgid "Your rental booking was cancelled. If you did not expect this, please contact the shop."
+msgstr ""
+
+#: includes/rbfw-emails.php
+msgid "If you paid a deposit of %s, the store will refund it after the returned item has been checked. Refunds are made manually by the store — please contact the store if you have any questions about your refund."
+msgstr ""
+
+#: includes/rbfw-emails.php
+msgid "Hello %s,"
+msgstr ""
+
+#: includes/rbfw-emails.php
+msgid "Thank you for booking with %s."
+msgstr ""
+
+#: includes/rbfw-frontend.php
+msgid "Checking availability…"
+msgstr ""
+
+#: includes/rbfw-frontend.php
+msgid "Please choose a start and end date."
+msgstr ""
+
+#: includes/rbfw-frontend.php
+msgid "Those dates overlap an existing booking. Please choose different dates."
+msgstr ""
+
+#: includes/rbfw-frontend.php
+msgid "Available for the selected dates."
+msgstr ""
+
+#: includes/rbfw-frontend.php
+msgid "Not available for those dates."
+msgstr ""
+
+#: includes/rbfw-frontend.php
+msgid "Rental total"
+msgstr ""
+
+#: includes/rbfw-frontend.php
+msgid "Refundable deposit"
+msgstr ""
+
+#: includes/rbfw-frontend.php
+msgid "Could not check availability. Please try again."
+msgstr ""
+
+#: includes/rbfw-frontend.php
+msgid "This booking form is only available for rental products."
+msgstr ""
+
+#: includes/rbfw-frontend.php
+msgid "Book now"
+msgstr ""
+
+#: includes/rbfw-frontend.php
+msgid "This product is not a rental product."
+msgstr ""
+
+#: includes/rbfw-frontend.php
+msgid "Those dates are already booked. Please choose different dates."
+msgstr ""
+
+#: includes/rbfw-pricing.php
+msgid "Please enter valid pickup and return dates."
+msgstr ""
+
+#: includes/rbfw-pricing.php
+msgid "Return date must be after the pickup date."
+msgstr ""
+
+#: includes/rbfw-pricing.php
+msgid "Minimum rental period is %d day(s)."
+msgstr ""
+
+#: includes/rbfw-pricing.php
+msgid "Maximum rental period is %d day(s)."
+msgstr ""
+
+#: includes/rbfw-product-fields.php
+msgid "Rental"
+msgstr ""
+
+#: includes/rbfw-product-fields.php
+msgid "Price per day"
+msgstr ""
+
+#: includes/rbfw-product-fields.php
+msgid "The rental price charged for each day. This is the price shown on the shop (with a \"/ day\" suffix)."
+msgstr ""
+
+#: includes/rbfw-product-fields.php
+msgid "Weekend rate"
+msgstr ""
+
+#: includes/rbfw-product-fields.php
+msgid "Optional per-day price for Saturday and Sunday. Leave empty to use the normal price per day every day."
+msgstr ""
+
+#: includes/rbfw-product-fields.php
+msgid "Deposit type"
+msgstr ""
+
+#: includes/rbfw-product-fields.php
+msgid "No deposit"
+msgstr ""
+
+#: includes/rbfw-product-fields.php
+msgid "Percentage of rental total"
+msgstr ""
+
+#: includes/rbfw-product-fields.php
+msgid "Fixed amount"
+msgstr ""
+
+#: includes/rbfw-product-fields.php
+msgid "Deposit value"
+msgstr ""
+
+#: includes/rbfw-product-fields.php
+msgid "Percentage (e.g. 20 for 20%) or fixed amount, depending on the deposit type. The deposit is charged once at checkout in addition to the full rental price, per unit rented, and is refunded by the store after the item is returned."
+msgstr ""
+
+#: includes/rbfw-product-fields.php
+#: includes/rbfw-settings.php
+msgid "Minimum rental days"
+msgstr ""
+
+#: includes/rbfw-product-fields.php
+#: includes/rbfw-settings.php
+msgid "Maximum rental days"
+msgstr ""
+
+#: includes/rbfw-product-fields.php
+msgid "Use 0 for no maximum."
+msgstr ""
+
+#: includes/rbfw-product-fields.php
+msgid "Buffer days"
+msgstr ""
+
+#: includes/rbfw-product-fields.php
+msgid "Days kept free between bookings (for cleaning or turnaround)."
+msgstr ""
+
+#: includes/rbfw-settings.php
+msgid "General"
+msgstr ""
+
+#: includes/rbfw-settings.php
+msgid "Email"
+msgstr ""
+
+#: includes/rbfw-settings.php
+msgid "Buffer days between rentals"
+msgstr ""
+
+#: includes/rbfw-settings.php
+msgid "Delete data on uninstall"
+msgstr ""
+
+#: includes/rbfw-settings.php
+msgid "Enable admin notification"
+msgstr ""
+
+#: includes/rbfw-settings.php
+msgid "Enable customer notification"
+msgstr ""
+
+#: includes/rbfw-settings.php
+msgid "Admin email address"
+msgstr ""
+
+#: includes/rbfw-settings.php
+msgid "Default rental rules applied to new rental products."
+msgstr ""
+
+#: includes/rbfw-settings.php
+msgid "Choose who gets notified when a booking is placed."
+msgstr ""
+
+#: includes/rbfw-settings.php
+msgid "Empty days kept between two rentals of the same product (for cleaning or handover)."
+msgstr ""
+
+#: includes/rbfw-settings.php
+msgid "Shortest rental period a customer can book."
+msgstr ""
+
+#: includes/rbfw-settings.php
+msgid "Longest rental period a customer can book."
+msgstr ""
+
+#: includes/rbfw-settings.php
+msgid "Delete all plugin data when the plugin is uninstalled"
+msgstr ""
+
+#: includes/rbfw-settings.php
+msgid "When enabled, uninstalling removes the bookings table and all plugin settings. WooCommerce order data is never deleted."
+msgstr ""
+
+#: includes/rbfw-settings.php
+msgid "Send an email to the admin when a new booking is placed"
+msgstr ""
+
+#: includes/rbfw-settings.php
+msgid "Send a confirmation email to the customer when a new booking is placed"
+msgstr ""
+
+#: includes/rbfw-settings.php
+msgid "Booking notifications for the shop admin are sent to this address."
+msgstr ""

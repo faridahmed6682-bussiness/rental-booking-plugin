@@ -1,0 +1,96 @@
+/* Rental Booking for WooCommerce — frontend styles (mobile-first). */
+
+.rbfw-booking-fields {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+	margin: 16px 0;
+}
+
+.rbfw-field {
+	flex: 1 1 0;
+	min-width: 0;
+}
+
+.rbfw-field label {
+	display: block;
+	font-weight: 600;
+	margin-bottom: 4px;
+}
+
+.rbfw-field input[type="date"] {
+	width: 100%;
+	max-width: 100%;
+	padding: 10px 12px;
+	border: 1px solid #ccc;
+	border-radius: 4px;
+	background: #fff;
+	font-size: 1rem;
+	line-height: 1.4;
+	box-sizing: border-box;
+}
+
+.rbfw-field input[type="date"]:focus {
+	border-color: #2271b1;
+	outline: 2px solid rgba(34, 113, 177, 0.25);
+	outline-offset: 0;
+}
+
+.rbfw-price-summary {
+	width: 100%;
+	border: 1px solid #e2e2e2;
+	border-radius: 6px;
+	background: #f7f7f7;
+	padding: 12px 16px;
+	box-sizing: border-box;
+}
+
+.rbfw-price-summary p {
+	margin: 4px 0;
+}
+
+.rbfw-price-summary .rbfw-subtotal {
+	font-weight: 700;
+	font-size: 1.1em;
+}
+
+.rbfw-availability {
+	width: 100%;
+	margin: 0;
+	font-size: 0.95em;
+}
+
+.rbfw-availability.ok {
+	color: #1e7e34;
+}
+
+.rbfw-availability.not-ok {
+	color: #b00020;
+}
+
+.rbfw-booking-form .single_add_to_cart_button:disabled,
+.single-product .single_add_to_cart_button:disabled {
+	opacity: 0.5;
+	cursor: not-allowed;
+}
+
+.rbfw-notice {
+	padding: 12px 16px;
+	border: 1px solid #e2e2e2;
+	border-radius: 6px;
+	background: #f7f7f7;
+}
+
+.rbfw-per-day {
+	font-size: 0.85em;
+	color: inherit;
+	opacity: 0.75;
+}
+
+/* Date fields side by side on desktop, stacked on mobile. */
+@media (min-width: 600px) {
+	.rbfw-booking-fields {
+		flex-direction: row;
+		flex-wrap: wrap;
+	}
+}
